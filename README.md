@@ -3,6 +3,6 @@ SolarGuard adalah prototype AIoT untuk memantau kinerja dan mendeteksi gangguan 
 
 Karena keterbatasan size dalam Meng-upload file pada GitHub, maka dari itu kami lampirkan dalam bentuk link G-Drive .
 Buka file, klik link berikut:
-https://drive.google.com/drive/folders/111gRCKKiR8CSvfH7ocnlCIOiDZ7fTDvn?usp=share_link
+https://drive.google.com/drive/folders/1sWKh6Pys_aaXlvTU_JbZlh1jtb103FZb?usp=share_link
 
 terdapat video penjelasaan langkah langkah set up.
